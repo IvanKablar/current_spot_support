@@ -2,11 +2,11 @@
 
 **🇩🇪 Deutsch** · [🇬🇧 English below](#english)
 
-Willkommen beim Support für **Current Spot** – der App für Börsen-Strompreise auf iPhone, Apple Watch, iPad, Mac und Wear OS.
+Willkommen beim Support für **Current Spot** – der App für Börsen-Strompreise auf Android, Wear OS, iPhone, Apple Watch, iPad und Mac.
 
-## 🐛 Fehler melden oder Frage stellen
+## 📧 Kontakt per E-Mail
 
-Bitte öffne ein **[Issue](../../issues/new)** – meist antworte ich innerhalb von 24 Stunden.
+Am schnellsten erreichst du mich per E-Mail: **[ivankablar25@gmail.com](mailto:ivankablar25@gmail.com)** – meist antworte ich innerhalb von 24 Stunden.
 
 Hilfreich für eine schnelle Lösung:
 - Was ist passiert, was hast du erwartet?
@@ -14,9 +14,9 @@ Hilfreich für eine schnelle Lösung:
 - Falls vorhanden: Screenshot
 - Logs kannst du direkt aus der App teilen (iPhone: **Mehr → Logs teilen**)
 
-## 📧 Kontakt
+## 🐛 Fehler melden auf GitHub
 
-Lieber per E-Mail? **ivankablar25@gmail.com**
+Du kannst auch ein **[Issue](../../issues/new)** öffnen.
 
 ## 🔗 Links
 
@@ -29,11 +29,11 @@ Lieber per E-Mail? **ivankablar25@gmail.com**
 
 # Current Spot – Support (English)
 
-Welcome to the support page for **Current Spot** – the app for exchange electricity prices on iPhone, Apple Watch, iPad, Mac, and Wear OS.
+Welcome to the support page for **Current Spot** – the app for exchange electricity prices on Android, Wear OS, iPhone, Apple Watch, iPad and Mac.
 
-## 🐛 Report a bug or ask a question
+## 📧 Contact by e-mail
 
-Please open an **[Issue](../../issues/new)** – I usually reply within 24 hours.
+The fastest way to reach me is by e-mail: **[ivankablar25@gmail.com](mailto:ivankablar25@gmail.com)** – I usually reply within 24 hours.
 
 Helpful for a quick resolution:
 - What happened, what did you expect?
@@ -41,9 +41,9 @@ Helpful for a quick resolution:
 - A screenshot, if available
 - You can share logs directly from the app (iPhone: **More → Share Logs**)
 
-## 📧 Contact
+## 🐛 Report a bug on GitHub
 
-Prefer e-mail? **ivankablar25@gmail.com**
+You can also open an **[Issue](../../issues/new)**.
 
 ## 🔗 Links
 
@@ -52,4 +52,4 @@ Prefer e-mail? **ivankablar25@gmail.com**
 
 ---
 
-*Current Spot is developed independently and is not affiliated with Tibber. Brand names are used solely to describe compatibility.*
+*Current Spot is developed independently and is not affiliated with Tibber or Octopus Energy. Brand names are used solely to describe compatibility.*
